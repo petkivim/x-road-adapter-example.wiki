@@ -9,10 +9,10 @@ This document describes how a developer's workstation can be setup.
 
 ### Getting the code
 
-There are several of ways to get code, e.g. download it as a [zip](https://github.com/petkivim/example-adapter/archive/master.zip) file or clone the git repository.
+There are several of ways to get code, e.g. download it as a [zip](https://github.com/petkivim/x-road-adapter-example/archive/master.zip) file or clone the git repository.
 
 ```
-git clone https://github.com/petkivim/example-adapter.git
+git clone https://github.com/petkivim/x-road-adapter-example.git
 ```
 
 The code is located in the ```src``` folder.
