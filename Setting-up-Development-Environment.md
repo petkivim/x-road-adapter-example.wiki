@@ -28,7 +28,7 @@ mvn clean install
 Running the above maven command generates the war file under the directory presented below:
 
 ```
-src/target/rest-gateway-x.x.x-SNAPSHOT.war
+src/target/example-adpter-x.x.x-SNAPSHOT.war
 ```
 #### Error on building the code
 
