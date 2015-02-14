@@ -19,7 +19,7 @@ The code is located in the ```src``` folder.
 
 ### Building the code
 
-Example Adapter uses maven as the build management tool. In order to build the whole project and generate the war  file (example-adapter-x.x.x-SNAPSHOT.war), you must run the maven command below from the ```src``` directory.
+Example Adapter uses Maven as the build management tool. In order to build the whole project and generate the war  file (example-adapter-x.x.x-SNAPSHOT.war), you must run the maven command below from the ```src``` directory.
 
 ```
 mvn clean install
