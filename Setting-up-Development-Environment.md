@@ -70,6 +70,6 @@ Below there's the default URL of the application.
 
 [http://localhost:8080/Adapter/Endpoint](http://localhost:8080/Adapter/Endpoint)
 
-N.B.! If example-adapter-x.x.x-SNAPSHOT.war file is manually copied in Tomcat's webapp folder, then the application can be accessed at:
+**N.B.!** If example-adapter-x.x.x-SNAPSHOT.war file is manually copied in Tomcat's webapp folder, then the application can be accessed at:
 
 [http://localhost:8080/example-adapter-x.x.x-SNAPSHOT/Endpoint](http://localhost:8080/example-adapter-x.x.x-SNAPSHOT/Endpoint)
